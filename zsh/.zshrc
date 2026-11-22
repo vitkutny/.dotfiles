@@ -1,4 +1,4 @@
-if command -v tmux &> /dev/null && [ -n "$PS1" ] && [[ ! "$TERM" =~ screen ]] && [[ ! "$TERM" =~ tmux ]] && [ -z "$TMUX" ]; then
+if command -v tmux &> /dev/null && [ -n "$TERM" ] && [[ ! "$TERM" =~ screen ]] && [[ ! "$TERM" =~ tmux ]] && [ -z "$TMUX" ]; then
 	TMUX_SESSION_PREFIX="$(basename "$PWD")#"
 	# strip invalid characters for tmux session
 	#TMUX_SESSION_PREFIX="${TMUX_SESSION_PREFIX//[:.]/_}"
