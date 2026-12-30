@@ -36,3 +36,8 @@ if [ -d ~/.kube/config.d ]; then
 fi
 
 export K9S_CONFIG_DIR=$HOME/.config/k9s
+
+# aws
+if [ -n "$(ls ~/.aws/credentials.d 2>/dev/null)" ]; then
+	(umask 077; for i in ~/.aws/credentials.d/*; do cat "$i"; echo; done > ~/.aws/credentials)
+fi

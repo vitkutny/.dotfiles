@@ -157,7 +157,7 @@ function clear_storage() {
 fpath=( ~/.config/zsh/functions "${fpath[@]}" )
 autoload -Uz $fpath[1]/*(-.:t)
 
-PROMPT='%~ %# '
+PROMPT='%~ '$'\n''%# '
 
 # Emit OSC 133 semantic prompt sequences
 # A: Start of prompt
